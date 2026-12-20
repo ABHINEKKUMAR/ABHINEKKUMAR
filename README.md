@@ -1,264 +1,213 @@
-
-<div align="center">
+&#x20;\<div align="center">
 
 # Hi 👋, I'm Abhinek Kumar Agarwal
 
-### Project Associate-II @ CSIR-CIMFR | Full Stack Developer | AI/ML & Computer Vision Developer
+### Full Stack Developer | AI/ML Engineer | Computer Vision Developer | Software Engineer
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=23&duration=3000&pause=1000&color=2E86C1&center=true&vCenter=true&width=850&lines=Full+Stack+Software+Developer;Artificial+Intelligence+%26+Machine+Learning;Computer+Vision+%26+Industrial+AI;DevOps+%26+Cloud+Engineering;Oracle+Database+Administration;Generative+AI+%7C+RAG+%7C+AI+Agents;Continuous+Learner+%26+Problem+Solver" />
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=23&duration=3000&pause=1000&color=2E86C1&center=true&vCenter=true&width=850&lines=Full+Stack+Software+Developer;Artificial+Intelligence+%26+Machine+Learning;Computer+Vision+%26+Industrial+AI;Java+%26+Backend+Engineering;DevOps+%26+Cloud+Engineering;Generative+AI+%7C+RAG+%7C+AI+Agents;Continuous+Learner+%26+Problem+Solver](https://readme-typing-svg.herokuapp.com?font=Poppins\&weight=600\&size=23\&duration=3000\&pause=1000\&color=2E86C1\&center=true\&vCenter=true\&width=850\&lines=Full+Stack+Software+Developer;Artificial+Intelligence+%26+Machine+Learning;Computer+Vision+%26+Industrial+AI;Java+%26+Backend+Engineering;DevOps+%26+Cloud+Engineering;Generative+AI+%7C+RAG+%7C+AI+Agents;Continuous+Learner+%26+Problem+Solver)" />
 
-<img src="https://komarev.com/ghpvc/?username=abhinekkumar&label=Profile%20Views&color=0e75b6&style=flat" />
+\<br/>
 
-</div>
+\<img src="[https://komarev.com/ghpvc/?username=abhinekkumar&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=abhinekkumar\&label=PROFILE+VIEWS\&color=0e75b6\&style=for-the-badge)" /> \<img src="[https://img.shields.io/github/followers/abhinekkumar?label=FOLLOWERS&style=for-the-badge&color=blue](https://img.shields.io/github/followers/abhinekkumar?label=FOLLOWERS\&style=for-the-badge\&color=blue)" /> \<img src="[https://img.shields.io/github/stars/abhinekkumar?label=TOTAL%20STARS&style=for-the-badge&color=yellow](https://img.shields.io/github/stars/abhinekkumar?label=TOTAL%20STARS\&style=for-the-badge\&color=yellow)" />
+
+\</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I am a **Project Associate-II at CSIR – Central Institute of Mining and Fuel Research (CSIR-CIMFR)** with **3+ years of professional experience** in software development, full stack engineering, artificial intelligence, machine learning, and computer vision.
+I am a **Project Associate-II at CSIR – Central Institute of Mining and Fuel Research (CSIR-CIMFR)** with 3+ years of professional experience working across software development, artificial intelligence, machine learning and computer vision.
 
-I am passionate about developing scalable software applications, intelligent systems, industrial automation solutions, and AI-powered products that address real-world engineering and business challenges.
+I enjoy building scalable applications, intelligent systems, automation solutions and AI-powered products that solve real-world problems.
 
-Currently, I am expanding my expertise in **DevOps, Cloud Computing, Oracle Database Administration, Enterprise Infrastructure, Generative AI, Distributed Systems, and System Design**.
+My interests span software engineering, full stack development, backend architecture, enterprise infrastructure, cloud computing and Generative AI.
 
 - 💼 Project Associate-II at CSIR-CIMFR
-- 💻 Full Stack Software Development
+- 💻 Full Stack & Backend Software Development
+- ☕ Java, Spring Boot & Microservices
 - 🤖 Artificial Intelligence & Machine Learning
-- 👁️ Computer Vision & Industrial Image Processing
-- ⚙️ Exploring DevOps, CI/CD & Infrastructure Automation
-- 🗄️ Learning Oracle Database 19c Administration & Security
-- ☁️ Exploring Cloud Computing & Cloud-Native Applications
-- 🧠 Learning Generative AI, LLMs, RAG & AI Agents
-- 📚 Interested in System Design, DSA & Competitive Programming
-- 🚀 Passionate about research, innovation and continuous learning
+- 👁️ Computer Vision & Image Processing
+- ⚙️ DevOps, CI/CD & Infrastructure Automation
+- ☁️ Cloud Computing & Cloud-Native Applications
+- 🧠 Generative AI, LLMs, RAG & AI Agents
+- 🗄️ Oracle Database Administration
+- 📚 System Design, DSA & Competitive Programming
 
 ---
 
 ## 🛠️ Technical Skills
 
-### 💻 Programming Languages
+### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,php" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,java,cpp,c,js,php](https://skillicons.dev/icons?i=python,java,cpp,c,js,php)" />
+\</p>
 
-### 🎨 Frontend Development
+### Frontend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,bootstrap,tailwind" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=react,nextjs,html,css,bootstrap,tailwind](https://skillicons.dev/icons?i=react,nextjs,html,css,bootstrap,tailwind)" />
+\</p>
 
-- Responsive Web Design
-- Component-Based Architecture
-- Dashboard Development
-- REST API Integration
+### Backend Development
 
-### ⚙️ Backend Development
+\<p>
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,django,flask,spring](https://skillicons.dev/icons?i=nodejs,express,django,flask,spring)" />
+\</p>
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask" />
-</p>
+### Databases
 
-- REST API Development
-- Authentication & Authorization
-- Role-Based Access Control
-- Server-Side Application Development
-- Database Integration
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite,redis](https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite,redis)" />
+\</p>
 
-### 🗄️ Databases
+### AI, Machine Learning & Computer Vision
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn](https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn)" />
+\</p>
 
-- Relational & NoSQL Databases
-- Database Design
-- SQL Queries
-- Data Management
-
-### 🤖 Artificial Intelligence & Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn" />
-</p>
-
-- NumPy
-- Pandas
-- Matplotlib
-- Supervised & Unsupervised Learning
+- NumPy, Pandas, Matplotlib
 - Regression & Classification
-- Support Vector Machines
 - Neural Networks
-- Image Processing
 - Feature Engineering
+- Image Processing & Segmentation
 - Model Evaluation & Validation
+- Industrial Computer Vision
 
-### 👁️ Computer Vision & Industrial AI
+### Development & Infrastructure Tools
 
-- OpenCV
-- Image Classification
-- Object Detection
-- Image Segmentation
-- Industrial Image Analysis
-- Particle Size Distribution
-- RGB & 3D Time-of-Flight Cameras
-- Industrial Automation
-- AI-Based Quality Prediction
-
-### 🔧 Development Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,figma,vercel,heroku" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,linux,bash,docker,kubernetes,jenkins,githubactions,terraform,ansible,nginx](https://skillicons.dev/icons?i=git,github,vscode,postman,linux,bash,docker,kubernetes,jenkins,githubactions,terraform,ansible,nginx)" />
+\</p>
 
 ---
 
 ## 📚 Currently Learning & Exploring
 
-### ♾️ DevOps & Site Reliability Engineering
-
-<p>
-<img src="https://skillicons.dev/icons?i=linux,bash,docker,kubernetes,jenkins,githubactions,terraform,ansible,nginx,prometheus,grafana" />
-</p>
+### ♾️ DevOps & SRE
 
 - Linux Administration – RHEL & Ubuntu
 - Shell Scripting
 - Networking Fundamentals
-- Docker & Containerization
-- Kubernetes & Container Orchestration
+- Docker & Kubernetes
 - CI/CD Pipelines
-- GitHub Actions & Jenkins
-- Infrastructure as Code
+- Jenkins & GitHub Actions
 - Terraform & Ansible
 - Monitoring & Observability
-- Site Reliability Engineering
 - DevSecOps
 
 ### ☁️ Cloud Computing
 
-<p>
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=aws,azure,gcp](https://skillicons.dev/icons?i=aws,azure,gcp)" />
+\</p>
 
-- AWS
-- Microsoft Azure
-- Google Cloud Platform
+- AWS, Azure & Google Cloud
+- Cloud Infrastructure
 - Virtual Machines
 - Cloud Networking
 - Cloud Security
-- Infrastructure Automation
 - Cloud-Native Architecture
 
 ### 🗄️ Oracle Database & Enterprise Infrastructure
 
-<img src="https://img.shields.io/badge/Oracle_Database-19c-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+\<img src="[https://img.shields.io/badge/Oracle_Database-19c-F80000?style=for-the-badge&logo=oracle&logoColor=white](https://img.shields.io/badge/Oracle_Database-19c-F80000?style=for-the-badge\&logo=oracle\&logoColor=white)" />
 
-- Oracle Database 19c Administration
 - Oracle Database Architecture
-- Oracle Home & Oracle Inventory
 - SQL & PL/SQL
-- Oracle Release Updates (RU)
+- Oracle Database Administration
 - OPatch & Datapatch
-- Database Security Remediation
+- Release Updates
 - RMAN Backup & Recovery
-- Oracle Data Guard
-- Performance Monitoring & Tuning
-- Database Upgrade & Migration
-- Enterprise Linux Infrastructure
+- Database Security
+- Performance Monitoring
 
-### ☕ Java Full Stack & Modern Backend Engineering
+### ☕ Java Full Stack & Backend Engineering
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,gradle,postgres,redis,kafka" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=java,spring,hibernate,maven,gradle,postgres,redis,kafka](https://skillicons.dev/icons?i=java,spring,hibernate,maven,gradle,postgres,redis,kafka)" />
+\</p>
 
 - Spring Boot
 - Spring Security
 - Hibernate & JPA
-- Microservices Architecture
+- Microservices
+- REST API Development
 - PostgreSQL
-- Redis
-- Apache Kafka
-- Event-Driven Architecture
-- API Gateway
+- Redis & Apache Kafka
 - Distributed Systems
 
-### 🧠 Generative AI & Large Language Models
+### 🧠 Generative AI & LLMs
 
-<img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge" />
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" />
+\<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)" />
+\<img src="[https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white](https://img.shields.io/badge/Ollama-000000?style=for-the-badge\&logo=ollama\&logoColor=white)" />
+\</p>
 
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
+- Large Language Models
+- Retrieval-Augmented Generation
 - Prompt Engineering
-- AI Agents
-- Agentic AI Workflows
+- AI Agents & Agentic Workflows
 - LangChain & LangGraph
 - Vector Databases
-- Model Context Protocol (MCP)
+- Model Context Protocol
 - Multimodal AI
-- Model Fine-Tuning
-- LLMOps & MLOps
+- MLOps & LLMOps
 
-### 🏗️ System Design & Software Architecture
+### 🏗️ System Design & Architecture
 
 - High-Level & Low-Level Design
-- Object-Oriented Design
+- Object-Oriented Programming
 - Design Patterns
-- Scalable System Architecture
-- Load Balancing
-- Caching
+- Scalable Architecture
+- Load Balancing & Caching
 - Message Queues
 - Distributed Systems
 - Database Scaling
 - Data Structures & Algorithms
-- Competitive Programming
 
 ### 🔌 IoT & Edge Computing
 
-<p>
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,cpp,python" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=arduino,raspberrypi,cpp,python](https://skillicons.dev/icons?i=arduino,raspberrypi,cpp,python)" />
+\</p>
 
 - ESP32 & Embedded Systems
-- Industrial IoT (IIoT)
+- Industrial IoT
 - Sensor Integration
 - MQTT
 - Wi-Fi CSI-Based Motion Sensing
 - Edge AI
-- Real-Time Data Acquisition
 
 ---
 
 ## 💼 Professional Experience
 
-### Project Associate-II
+### Project Associate-II | CSIR-CIMFR
 
-**CSIR – Central Institute of Mining and Fuel Research (CSIR-CIMFR)**
+**CSIR – Central Institute of Mining and Fuel Research**
 
-#### Key Responsibilities
-
-- Designing and developing full stack software applications.
-- Developing AI and machine learning solutions for industrial applications.
-- Building computer vision and image-processing systems.
-- Developing interactive dashboards and visualization platforms.
+- Designing and developing software applications.
+- Building AI/ML solutions for industrial applications.
+- Developing computer vision and image-processing systems.
+- Building interactive dashboards and visualization platforms.
 - Integrating industrial cameras, sensors and data acquisition systems.
 - Developing REST APIs and database-driven applications.
-- Performing machine learning model training, testing and validation.
-- Working on software automation and application optimization.
-- Collaborating with multidisciplinary research and engineering teams.
+- Performing model training, testing and validation.
+- Working on automation and application optimization.
 
 ---
 
 ## 🚀 Featured Projects
 
-### ⛏️ AI-Powered Iron Ore Classification & Quality Analysis
+### ⛏️ 1. AI-Powered Iron Ore Classification & Quality Analysis
 
-An industrial AI software solution for iron ore classification, quality estimation and particle analysis.
+An industrial AI solution for image-based iron ore analysis, classification and quality estimation.
 
-**Technical Areas:**
+**Key Areas:**
 
 - RGB Image Processing
 - Machine Learning & Deep Learning
@@ -266,73 +215,100 @@ An industrial AI software solution for iron ore classification, quality estimati
 - Fe Content Prediction
 - Feature Engineering
 - RBF-SVR Regression
-- Industrial RGB & 3D Camera Integration
 - Particle Size Analysis
 - Contour Detection
 - Volume Estimation
-- Real-Time Monitoring Dashboards
+- Industrial Camera Integration
 
-**Technologies:** Python, OpenCV, TensorFlow, Scikit-Learn, Flask, React.js, SQLite.
+**Technologies:** Python, OpenCV, TensorFlow, Scikit-Learn, Flask, React, SQLite.
 
----
+### 📚 2. Book Management Platform
 
-### 📚 Book Management Platform
+A full stack book management application with authentication, dashboards, book management, reviews and administrative functionality.
 
-A full stack book management system featuring authentication, interactive dashboards, book management, reviews and administrative functionality.
+**Technologies:** React, Next.js, Node.js, REST APIs, Database Management.
 
-**Technologies:** React.js, Next.js, Node.js, MongoDB, REST APIs.
+### 🌐 3. Dynamic Content Management System
 
----
+A CMS platform with authentication, role-based access control, dynamic content management and administrative dashboards.
 
-### 🌐 Dynamic Content Management System
+**Technologies:** React, Node.js, Express.js, SQLite, REST APIs.
 
-A scalable CMS platform with user authentication, role-based access control, dashboards and dynamic content management.
+### 💧 4. Smart Sprinkler Automation
 
-**Technologies:** React.js, Node.js, Express.js, Database Management.
+An IoT-based automation project designed to detect vehicles and automatically activate water sprinklers using sensors.
 
----
+**Technologies:** IoT, Embedded Systems, Sensor Integration, Automation.
 
-### 💧 Smart Sprinkler Automation
+### 📡 5. ESP32-Based Wi-Fi Motion Sensing
 
-An IoT-based automation system designed to detect vehicles and automatically activate water sprinklers using sensors.
-
-**Technical Areas:** IoT, Embedded Systems, Sensor Integration, Industrial Automation.
-
----
-
-### 📡 ESP32-Based Wi-Fi Motion Sensing
-
-An experimental wireless sensing system exploring motion detection using Wi-Fi Channel State Information (CSI).
+An experimental wireless sensing project exploring motion detection using Wi-Fi Channel State Information.
 
 **Technologies:** ESP32-S3, ESP-IDF, C/C++, Wi-Fi CSI, OLED Display.
 
 ---
 
-## 🔬 Current Technical Focus
+## 📊 GitHub Analytics
 
-- AI-powered industrial software development
-- Improving machine learning model accuracy
-- Enterprise database security and remediation
-- Oracle Database patch management
-- Linux infrastructure administration
-- DevOps and cloud automation
-- Generative AI-powered applications
-- RAG pipelines and autonomous AI agents
-- High-performance and scalable software systems
+\<div align="center">
+
+### GitHub Statistics
+
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=abhinekkumar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=abhinekkumar\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=abhinekkumar&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=abhinekkumar\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+### Contribution Streak
+
+\<img src="[https://streak-stats.demolab.com?user=abhinekkumar&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=abhinekkumar\&theme=tokyonight\&hide_border=true)" />
+
+### Contribution Activity
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=abhinekkumar&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=abhinekkumar\&theme=tokyo-night\&hide_border=true)" />
+
+### GitHub Trophies
+
+\<img src="[https://github-profile-trophy.vercel.app/?username=abhinekkumar&theme=algolia&row=2&column=4&no-frame=true](https://github-profile-trophy.vercel.app/?username=abhinekkumar\&theme=algolia\&row=2\&column=4\&no-frame=true)" />
+
+\</div>
+
+---
+
+## 👀 Repository Visitor Analytics
+
+Explore how people interact with my public repositories.
+
+**GitHub provides repository traffic analytics for the last 14 days.**
+
+| Metric             | What it measures             |
+| ------------------ | ---------------------------- |
+| 👁️ Views          | Repository page views        |
+| 👥 Unique Visitors | Distinct visitors            |
+| 📥 Clones          | Repository clone activity    |
+| 🔗 Referrers       | Sources sending visitors     |
+| 📄 Popular Content | Most viewed repository pages |
+
+**Explore my repository analytics:**
+
+[View My GitHub Repositories](https://github.com/abhinekkumar?tab=repositories)
+
+[GitHub Traffic Analytics Documentation](https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/viewing-traffic-to-a-repository)
+
+> Note: GitHub does not expose the identities of people viewing repositories. Traffic analytics shows aggregated statistics, not visitor usernames.
 
 ---
 
 ## 🎯 Learning Goals – 2027
 
-- [ ] Advanced Artificial Intelligence & Machine Learning
+- [ ] Advanced AI & Machine Learning
 - [ ] Deep Learning & Computer Vision
 - [ ] DevOps & DevSecOps
 - [ ] AWS & Microsoft Azure
 - [ ] Oracle Database Administration
-- [ ] Java Spring Boot Full Stack Development
-- [ ] Advanced React.js & Node.js Development
+- [ ] Java Spring Boot Development
+- [ ] Advanced React & Node.js
 - [ ] Microservices & Distributed Systems
-- [ ] Generative AI, LLMs, RAG & AI Agents
+- [ ] Generative AI, LLMs & RAG
 - [ ] MLOps & LLMOps
 - [ ] Advanced System Design
 - [ ] Data Structures & Algorithms
@@ -342,73 +318,36 @@ An experimental wireless sensing system exploring motion detection using Wi-Fi C
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=abhinekkumar&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhinekkumar&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://streak-stats.demolab.com?user=abhinekkumar&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=abhinekkumar&theme=algolia&row=2&column=4&no-frame=true" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhinekkumar&theme=tokyo-night&hide_border=true" />
-
-</div>
-
----
-
 ## 🌐 Connect With Me
 
-<div align="center">
+\<div align="center">
 
-<a href="https://www.linkedin.com/in/abhinek-agarwal-617a42181">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+\<a href="[https://www.linkedin.com/in/abhinek-agarwal-617a42181](https://www.linkedin.com/in/abhinek-agarwal-617a42181)">
+\<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
 
-<a href="mailto:abhinekagarwal2512@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+\<a href="mailto\:abhinekagarwal2512\@gmail.com">
+\<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
 
-<a href="https://github.com/abhinekkumar">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+\<a href="[https://github.com/abhinekkumar](https://github.com/abhinekkumar)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
 
-</div>
+\</div>
 
 ---
 
 ## 💡 Personal Philosophy
 
-> Great software is built through continuous learning, thoughtful engineering, experimentation, and persistence. Every challenge is an opportunity to create something impactful.
+> Great software is built through continuous learning, thoughtful engineering, experimentation and persistence. Every challenge is an opportunity to create something impactful.
 
----
-
-<div align="center">
+\<div align="center">
 
 ### Thanks for visiting my profile! 👋
 
-**Learn continuously. Build intelligently. Innovate responsibly.**
+**Learn Continuously. Build Intelligently. Innovate Responsibly.**
 
-⭐ Feel free to explore my repositories and connect with me.
+⭐ Explore my repositories and feel free to connect!
 
-</div>
-
+\</div>
